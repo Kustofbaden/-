@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kustof | Профессиональная разработка чат-ботов и сайтов</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Киберпанк прелоадер -->
+    <div class="cyber-loader">
+        <div class="matrix-bg"></div>
+        <div class="loader-content">
+            <div class="hacker-terminal">
+                <div class="terminal-header">
+                    <div class="window-controls">
+                        <span class="control close"></span>
+                        <span class="control minimize"></span>
+                        <span class="control maximize"></span>
+                    </div>
+                    <span class="terminal-title">system_boot.exe</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="command-line">
+                        <span class="prompt">></span>
+                        <span class="command">Initializing KUSTOF_OS v3.0</span>
+                    </div>
+                    <div class="command-line">
+                        <span class="prompt">></span>
+                        <span class="command">Loading neural modules...</span>
+                        <span class="status success">DONE</span>
+                    </div>
+                    <div class="command-line">
+                        <span class="prompt">></span>
+                        <span class="command">Booting AI core processor...</span>
+                        <span class="status loading">LOADING</span>
+                    </div>
+                    <div class="command-line">
+                        <span class="prompt">></span>
+                        <span class="command">Establishing quantum link...</span>
+                        <span class="status success">CONNECTED</span>
+                    </div>
+                    <div class="command-line blinking">
+                        <span class="prompt">></span>
+                        <span class="command">Ready to create digital solutions</span>
+                        <span class="cursor">█</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cyber-progress">
+                <div class="progress-text">SYSTEM INITIALIZATION</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="0"></div>
+                </div>
+                <div class="progress-percent">0%</div>
+            </div>
+
+            <div class="system-stats">
+                <div class="stat">
+                    <span class="stat-name">PROCESSOR</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill" style="width: 85%"></div>
+                    </div>
+                    <span class="stat-value">85%</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-name">MEMORY</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill" style="width: 70%"></div>
+                    </div>
+                    <span class="stat-value">70%</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-name">NETWORK</span>
+                    <div class="stat-bar">
+                        <div class="stat-fill" style="width: 95%"></div>
+                    </div>
+                    <span class="stat-value">95%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">KUSTOF</span>
+                <span class="logo-badge">DEV</span>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Главная</a>
+                <a href="#about" class="nav-link">Обо мне</a>
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#portfolio" class="nav-link">Работы</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Доступен для новых проектов
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Создаю digital-продукты,</span>
+                    <span class="title-line accent">которые приносят прибыль</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Профессиональная разработка умных чат-ботов и веб-решений, 
+                    которые увеличивают продажи и автоматизируют бизнес-процессы 24/7
+                </p>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-number" data-target="47">0</div>
+                        <div class="stat-label">% рост конверсии</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number" data-target="60">0</div>
+                        <div class="stat-label">% экономия времени</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">работают продажи</div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Начать проект
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary">
+                        <i class="fas fa-eye"></i>
+                        Смотреть работы
+                    </a>
+                </div>
+
+                <div class="hero-scroll">
+                    <div class="scroll-indicator"></div>
+                    <span>Листайте вниз</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Живое окно с кодом -->
+    <section class="code-showcase">
+        <div class="container">
+            <div class="code-window">
+                <div class="window-header">
+                    <div class="window-controls">
+                        <span class="control close"></span>
+                        <span class="control minimize"></span>
+                        <span class="control maximize"></span>
+                    </div>
+                    <div class="window-title">digital_solutions.py — Kustof</div>
+                </div>
+                <div class="code-content">
+                    <div class="code-line"><span class="line-number">1</span><span class="code-comment"># Автоматизирую бизнес-процессы и увеличиваю прибыль</span></div>
+                    <div class="code-line"><span class="line-number">2</span><span class="code-keyword">class</span> <span class="code-class">BusinessSolution</span>:</div>
+                    <div class="code-line"><span class="line-number">3</span>    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-param">self</span>):</div>
+                    <div class="code-line"><span class="line-number">4</span>        <span class="code-param">self</span>.conversion_rate = <span class="code-number">47</span>  <span class="code-comment"># % рост</span></div>
+                    <div class="code-line"><span class="line-number">5</span>        <span class="code-param">self</span>.time_saved = <span class="code-number">60</span>  <span class="code-comment"># % экономия</span></div>
+                    <div class="code-line"><span class="line-number">6</span>        <span class="code-param">self</span>.availability = <span class="code-string">"24/7"</span></div>
+                    <div class="code-line blinking-line"><span class="line-number">7</span>    <span class="code-keyword">def</span> <span class="code-function">generate_profit</span>(<span class="code-param">self</span>):<span class="cursor">|</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Превращаю технические задачи в бизнес-результаты</h2>
+                    <p class="about-description">
+                        За 3+ года я создал более 50 digital-решений для бизнеса. 
+                        Я не просто пишу код — я создаю инструменты, которые работают 
+                        на ваш результат и приносят измеримую прибыль.
+                    </p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3><i class="fas fa-robot"></i> AI & Чат-боты</h3>
+                            <div class="skill-list">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Telegram API</span>
+                                <span class="skill-tag">OpenAI</span>
+                                <span class="skill-tag">NLP</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-code"></i> Веб-разработка</h3>
+                            <div class="skill-list">
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">HTML/CSS</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3><i class="fas fa-bolt"></i> Автоматизация</h3>
+                            <div class="skill-list">
+                                <span class="skill-tag">Selenium</span>
+                                <span class="skill-tag">API Integration</span>
+                                <span class="skill-tag">CRM Systems</span>
+                                <span class="skill-tag">Database</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="images/bot-developer.jpg" alt="Kustof" class="profile-img">
+                        <div class="experience-badge">
+                            <div class="badge-content">
+                                <div class="years">3+</div>
+                                <div class="label">года опыта</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Мои услуги приносят реальные результаты</h2>
+            <p class="section-subtitle">Каждое решение — это вклад в рост вашего бизнеса</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="service-badge">ХИТ</div>
+                    </div>
+                    <h3>Умные чат-боты</h3>
+                    <p class="service-description">
+                        Автоматизируйте продажи, поддержку клиентов и бизнес-процессы 
+                        с помощью интеллектуальных Telegram ботов
+                    </p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>AI-ассистенты с персонализацией</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Интеграция с CRM и платежами</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Аналитика в реальном времени</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">от 15 000 ₽</span>
+                        <span class="price-note">окупается за 2 недели</span>
+                    </div>
+                    <button class="btn btn-primary service-btn" onclick="scrollToContact('Чат-бот')">
+                        Заказать бота
+                    </button>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="service-badge">ПОПУЛЯРНО</div>
+                    </div>
+                    <h3>Веб-сайты</h3>
+                    <p class="service-description">
+                        Современные и быстрые сайты, которые превращают посетителей 
+                        в клиентов и эффективно представляют ваш бренд
+                    </p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Адаптивный дизайн</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>SEO-оптимизация</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Высокая скорость</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">от 25 000 ₽</span>
+                        <span class="price-note">результат через 7 дней</span>
+                    </div>
+                    <button class="btn btn-primary service-btn" onclick="scrollToContact('Веб-сайт')">
+                        Обсудить проект
+                    </button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="service-badge">ВЫГОДА</div>
+                    </div>
+                    <h3>Автоматизация</h3>
+                    <p class="service-description">
+                        Оптимизируйте рутинные задачи и бизнес-процессы с помощью 
+                        кастомных систем автоматизации
+                    </p>
+                    <div class="service-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Парсинг и сбор данных</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Автоматические отчеты</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Интеграция сервисов</span>
+                        </div>
+                    </div>
+                    <div class="service-price">
+                        <span class="price">от 10 000 ₽</span>
+                        <span class="price-note">экономия с первого дня</span>
+                    </div>
+                    <button class="btn btn-primary service-btn" onclick="scrollToContact('Автоматизация')">
+                        Автоматизировать
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Реальные кейсы и результаты</h2>
+            <p class="section-subtitle">Посмотрите, как мои решения помогают бизнесу расти</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/project-showcase.jpg" alt="Интернет-магазин">
+                        <div class="portfolio-overlay">
+                            <button class="view-project" onclick="openProject('project1')">
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Бот для интернет-магазина</h3>
+                        <div class="portfolio-result">
+                            <i class="fas fa-chart-line"></i>
+                            +63% к продажам за 2 месяца
+                        </div>
+                        <p>Разработал AI-бота с рекомендательной системой, интеграцией с CRM и автоматическим приемом заказов 24/7</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI</span>
+                            <span class="tech-tag">Telegram API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/success-client.jpg" alt="Стартап">
+                        <div class="portfolio-overlay">
+                            <button class="view-project" onclick="openProject('project2')">
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Лендинг для IT-стартапа</h3>
+                        <div class="portfolio-result">
+                            <i class="fas fa-bullseye"></i>
+                            230+ заявок с конверсией 18%
+                        </div>
+                        <p>Создал высококонверсионный лендинг с анимированной подачей и интегрированной CRM-системой</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="images/code-window.jpg" alt="Автоматизация">
+                        <div class="portfolio-overlay">
+                            <button class="view-project" onclick="openProject('project3')">
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Система автоматизации</h3>
+                        <div class="portfolio-result">
+                            <i class="fas fa-clock"></i>
+                            Экономия 25 часов/неделю
+                        </div>
+                        <p>Разработал систему автоматических отчетов и уведомлений, интегрированную с 15+ внешними сервисами</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Selenium</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Баннер -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готовы увеличить прибыль вашего бизнеса?</h2>
+                <p>Получите бесплатную консультацию и расчет стоимости для вашего проекта</p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <i class="fas fa-calendar-check"></i>
+                        Получить консультацию
+                    </a>
+                    <a href="https://t.me/Kustofbaden" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-telegram"></i>
+                        Написать в Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Давайте создадим что-то великое вместе!</h2>
+                    <p class="contact-description">
+                        Отвечаю в Telegram в течение 15 минут. Обсудим ваш проект 
+                        и найдем оптимальное решение для вашего бизнеса.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Telegram</h3>
+                                <p>@Kustofbaden</p>
+                                <p>Быстрый ответ, удобное обсуждение</p>
+                                <button class="contact-btn" onclick="sendTelegramMessage()">
+                                    Написать сообщение
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Консультация</h3>
+                                <p>30 минут анализа ваших задач</p>
+                                <p>Расчет стоимости и сроков</p>
+                                <button class="contact-btn secondary" onclick="openContactForm()">
+                                    Записаться бесплатно
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form" id="contactForm">
+                    <h3>Получить расчет проекта</h3>
+                    <form id="projectForm">
+                        <div class="form-group">
+                            <input type="text" id="clientName" name="name" class="form-input" placeholder=" " required>
+                            <label for="clientName" class="form-label">Как к вам обращаться? *</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="clientContact" name="contact" class="form-input" placeholder=" " required>
+                            <label for="clientContact" class="form-label">Telegram или телефон *</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="projectType" name="type" class="form-input">
+                                <option value="">Выберите тип проекта</option>
+                                <option value="bot">Чат-бот для бизнеса</option>
+                                <option value="website">Веб-сайт/лендинг</option>
+                                <option value="automation">Автоматизация</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="clientMessage" name="message" class="form-textarea" placeholder="Опишите ваши задачи и цели..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Получить бесплатную консультацию
+                        </button>
+                    </form>
+                    <p class="form-note">Я свяжусь с вами в течение 15 минут для уточнения деталей</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <span class="logo-text">KUSTOF</span>
+                        <span class="logo-badge">DEV</span>
+                    </div>
+                    <p class="footer-description">
+                        Создаю digital-решения, которые приносят прибыль и автоматизируют бизнес
+                    </p>
+                    <div class="social-links">
+                        <a href="https://t.me/Kustofbaden" class="social-link" target="_blank">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Услуги</h4>
+                        <a href="#services">Чат-боты</a>
+                        <a href="#services">Веб-сайты</a>
+                        <a href="#services">Автоматизация</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Навигация</h4>
+                        <a href="#about">Обо мне</a>
+                        <a href="#portfolio">Портфолио</a>
+                        <a href="#contact">Контакты</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kustof. Профессиональная разработка с измеримым результатом</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
